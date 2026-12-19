@@ -1,0 +1,17 @@
+<roblox version="4">
+  <Item class="Model" referent="RBX0">
+    <Properties><string name="Name">Island</string></Properties>
+    <Item class="MeshPart" referent="RBX1">
+      <Properties><ContentId name="MeshId"><url>rbxassetid://101</url></ContentId></Properties>
+    </Item>
+    <Item class="MeshPart" referent="RBX2">
+      <Properties><Content name="MeshContent"><uri>rbxassetid://101</uri></Content></Properties>
+    </Item>
+    <Item class="Sound" referent="RBX3">
+      <Properties><Content name="SoundId"><url>https://www.roblox.com/asset/?id=202</url></Content></Properties>
+    </Item>
+    <Item class="ModuleScript" referent="RBX4">
+      <Properties><ProtectedString name="Source"><![CDATA[-- ignored rbxassetid://303]]></ProtectedString></Properties>
+    </Item>
+  </Item>
+</roblox>

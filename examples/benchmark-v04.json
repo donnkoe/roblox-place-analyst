@@ -1,0 +1,351 @@
+{
+  "scope": "Title retrieval only. All queries counted, including network failures.",
+  "v0.3": {
+    "checkedUTC": "2026-12-18T18:31:32.136635+00:00",
+    "counts": {
+      "total": 20,
+      "first": 20,
+      "later": 0,
+      "missing": 0,
+      "unavailable": 0,
+      "top8": 20
+    },
+    "rows": [
+      {
+        "title": "Hideout",
+        "expected": 126585979330205,
+        "first": 126585979330205,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Anime Card Farm",
+        "expected": 125039473548047,
+        "first": 125039473548047,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Dueling Grounds",
+        "expected": 94217045453265,
+        "first": 94217045453265,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Potato Empire",
+        "expected": 72297563441708,
+        "first": 72297563441708,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Natural Disaster Survival",
+        "expected": 189707,
+        "first": 189707,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Adopt Me!",
+        "expected": 920587237,
+        "first": 920587237,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Brookhaven RP",
+        "expected": 4924922222,
+        "first": 4924922222,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Blox Fruits",
+        "expected": 2753915549,
+        "first": 2753915549,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Tower of Hell",
+        "expected": 1962086868,
+        "first": 1962086868,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Murder Mystery 2",
+        "expected": 142823291,
+        "first": 142823291,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Jailbreak",
+        "expected": 606849621,
+        "first": 606849621,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Bee Swarm Simulator",
+        "expected": 1537690962,
+        "first": 1537690962,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Build A Boat For Treasure",
+        "expected": 537413528,
+        "first": 537413528,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Work at a Pizza Place",
+        "expected": 192800,
+        "first": 192800,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Piggy",
+        "expected": 4623386862,
+        "first": 4623386862,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "DOORS",
+        "expected": 6516141723,
+        "first": 6516141723,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Arsenal",
+        "expected": 286090429,
+        "first": 286090429,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Epic Minigames",
+        "expected": 277751860,
+        "first": 277751860,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Theme Park Tycoon 2",
+        "expected": 69184822,
+        "first": 69184822,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "MeepCity",
+        "expected": 370731277,
+        "first": 370731277,
+        "rank": 1,
+        "status": "first"
+      }
+    ]
+  },
+  "v0.4": {
+    "checkedUTC": "2026-12-18T18:37:45.880550+00:00",
+    "counts": {
+      "total": 20,
+      "first": 20,
+      "later": 0,
+      "missing": 0,
+      "unavailable": 0,
+      "top8": 20
+    },
+    "rows": [
+      {
+        "title": "Hideout",
+        "expected": 126585979330205,
+        "first": 126585979330205,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Anime Card Farm",
+        "expected": 125039473548047,
+        "first": 125039473548047,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Dueling Grounds",
+        "expected": 94217045453265,
+        "first": 94217045453265,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Potato Empire",
+        "expected": 72297563441708,
+        "first": 72297563441708,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Natural Disaster Survival",
+        "expected": 189707,
+        "first": 189707,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Adopt Me!",
+        "expected": 920587237,
+        "first": 920587237,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Brookhaven RP",
+        "expected": 4924922222,
+        "first": 4924922222,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Blox Fruits",
+        "expected": 2753915549,
+        "first": 2753915549,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Tower of Hell",
+        "expected": 1962086868,
+        "first": 1962086868,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Murder Mystery 2",
+        "expected": 142823291,
+        "first": 142823291,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Jailbreak",
+        "expected": 606849621,
+        "first": 606849621,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Bee Swarm Simulator",
+        "expected": 1537690962,
+        "first": 1537690962,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Build A Boat For Treasure",
+        "expected": 537413528,
+        "first": 537413528,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Work at a Pizza Place",
+        "expected": 192800,
+        "first": 192800,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Piggy",
+        "expected": 4623386862,
+        "first": 4623386862,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "DOORS",
+        "expected": 6516141723,
+        "first": 6516141723,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Arsenal",
+        "expected": 286090429,
+        "first": 286090429,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Epic Minigames",
+        "expected": 277751860,
+        "first": 277751860,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "Theme Park Tycoon 2",
+        "expected": 69184822,
+        "first": 69184822,
+        "rank": 1,
+        "status": "first"
+      },
+      {
+        "title": "MeepCity",
+        "expected": 370731277,
+        "first": 370731277,
+        "rank": 1,
+        "status": "first"
+      }
+    ]
+  },
+  "shareTest": [
+    {
+      "inputIndex": 1,
+      "baselineFirstAttempt": "unavailable",
+      "baselineRetry": 126585979330205,
+      "v0.4": 126585979330205,
+      "universeId": 10774617307,
+      "creator": "SleepyGiant Games",
+      "status": "resolved",
+      "method": "Unique public title and description match among search candidates"
+    },
+    {
+      "inputIndex": 2,
+      "baselineFirstAttempt": "unavailable",
+      "baselineRetry": 125039473548047,
+      "v0.4": 125039473548047,
+      "universeId": 10144587520,
+      "creator": "Anime Card Factory",
+      "status": "resolved",
+      "method": "Unique public title and description match among search candidates"
+    },
+    {
+      "inputIndex": 3,
+      "baselineFirstAttempt": "unavailable",
+      "baselineRetry": 94217045453265,
+      "v0.4": 94217045453265,
+      "universeId": 9051406594,
+      "creator": "Dueling Grounds",
+      "status": "resolved",
+      "method": "Unique public title and description match among search candidates"
+    },
+    {
+      "inputIndex": 4,
+      "baselineFirstAttempt": "unavailable",
+      "baselineRetry": 72297563441708,
+      "v0.4": 72297563441708,
+      "universeId": 10772211900,
+      "creator": "Elite Harvesters",
+      "status": "resolved",
+      "method": "Unique public title and description match among search candidates"
+    }
+  ]
+}

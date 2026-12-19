@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Roblox Place Analyst
+__pycache__/
+*.py[cod]
+*.zip
+.venv/
+.env*
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+!examples/island.rbxmx
+*.log
+.DS_Store
+Thumbs.db

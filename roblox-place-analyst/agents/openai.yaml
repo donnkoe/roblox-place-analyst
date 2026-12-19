@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox Place Analyst"
+  short_description: "Сравнение Roblox-игр, проверка источников и подбор моделей"
+  default_prompt: "Используй $roblox-place-analyst для разбора игры по ссылке, проверь ключевые кадры и предложи первый тест в Studio."

@@ -1,0 +1,109 @@
+{
+  "sources": {
+    "train": {
+      "origin": "SleepyGiant Games",
+      "url": "https://www.roblox.com/games/126585979330205"
+    },
+    "run": {
+      "origin": "WatchMeWin",
+      "url": "https://www.youtube.com/watch?v=toWBQ4GZWg4"
+    },
+    "cards": {
+      "origin": "Anime Card Factory",
+      "url": "https://www.roblox.com/games/125039473548047"
+    },
+    "guide": {
+      "origin": "All Things How",
+      "url": "https://allthings.how/anime-card-farm-beginner-guide-cards-card-boxes-and-offline-cash/"
+    },
+    "duel": {
+      "origin": "Dueling Grounds",
+      "url": "https://www.roblox.com/games/94217045453265"
+    },
+    "combat": {
+      "origin": "Pocket Tactics",
+      "url": "https://www.pockettactics.com/dueling-grounds-mechanics"
+    },
+    "farm": {
+      "origin": "Elite Harvesters",
+      "url": "https://www.roblox.com/games/72297563441708"
+    },
+    "mirror": {
+      "origin": "Elite Harvesters",
+      "url": "https://bloxnew.com/potato-empire/"
+    }
+  },
+  "claims": [
+    {
+      "claim": "Hideout uses train fuel",
+      "support": [
+        "train",
+        "run"
+      ],
+      "note": "15:49.158, visible fuel bin"
+    },
+    {
+      "claim": "Anime Card Farm includes offline earnings",
+      "support": [
+        "cards",
+        "guide"
+      ],
+      "note": "The secondary article may repeat creator information. Duration is unverified."
+    },
+    {
+      "claim": "Dueling Grounds distinguishes blocking and parrying",
+      "support": [
+        "duel",
+        "combat"
+      ]
+    },
+    {
+      "claim": "Potato Empire pets can help farm",
+      "support": [
+        "farm",
+        "mirror"
+      ],
+      "note": "Guide explicitly derives from official page."
+    },
+    {
+      "claim": "Origin of the train bridge model",
+      "support": []
+    }
+  ],
+  "routes": [
+    {
+      "source": "run",
+      "mode": "The Train (standard route, 2026-12-17)",
+      "observations": [
+        {
+          "ms": 41308,
+          "zone": "Кабина"
+        },
+        {
+          "ms": 48000,
+          "zone": "Платформа"
+        },
+        {
+          "ms": 49863,
+          "zone": "Стеллаж топлива"
+        },
+        {
+          "ms": 54863,
+          "zone": "Эскалатор"
+        },
+        {
+          "ms": 949158,
+          "zone": "Приёмник топлива"
+        },
+        {
+          "ms": 2847475,
+          "zone": "Финальная станция"
+        },
+        {
+          "ms": 3091013,
+          "zone": "Вертолётная площадка"
+        }
+      ]
+    }
+  ]
+}
