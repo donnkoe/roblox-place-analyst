@@ -1,8 +1,12 @@
-# Roblox Place Analyst
+![Roblox Place Analyst](media/banner.png)
 
 **Turn one Roblox link into a first playtest.** An open-source AI agent skill for Roblox game analysis and development. Analyze gameplay mechanics, map layouts, visual assets, UI, economy, and progression. Discover Creator Store assets, inspect project files, analyze video frames, and generate actionable development blueprints for Roblox Studio.
 
 [Read the sample report](examples/island.md) · [Install](#install) · [Try it offline](#try-it-offline) · [Русский](README.ru.md)
+
+![5 instances, 2 unique asset IDs, 1 script](media/demo.gif)
+
+*Offline demo · A visual summary of the sample file inspection. The IDs are placeholders.* [island.rbxmx](examples/island.rbxmx)
 
 > **You** · “I like Natural Disaster Survival. I have a small island and no art budget. What should I build first?”
 >

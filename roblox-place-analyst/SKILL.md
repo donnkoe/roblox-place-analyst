@@ -2,7 +2,7 @@
 name: roblox-place-analyst
 description: "Analyze a Roblox game by title, public Roblox share link, place URL or ID, find Creator Store alternatives, inspect user-supplied .rbxlx or .rbxmx files, and plan an original Roblox Studio prototype. Compare multiple games, review footage frame by frame, match visual asset candidates and analyze a selected Studio project. Разбор коротких ссылок Roblox, покадровый анализ видео, подбор паков и адаптация механик под свою карту. Use for reference analysis and project planning, not general Luau debugging."
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
 ---
 
 # Roblox Place Analyst
