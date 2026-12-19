@@ -1,12 +1,37 @@
 ![Roblox Place Analyst](media/banner.png)
 
-**От ссылки на Roblox до первого теста в Studio.** Скилл разбирает, какие решения принимает игрок, ищет модели и предлагает собственный прототип. Для старта хватит названия или ссылки.
+[![Stars](https://img.shields.io/github/stars/donnkoe/roblox-place-analyst?style=flat)](https://github.com/donnkoe/roblox-place-analyst/stargazers) [![Release](https://img.shields.io/github/v/release/donnkoe/roblox-place-analyst)](https://github.com/donnkoe/roblox-place-analyst/releases/latest) [![Tests](https://github.com/donnkoe/roblox-place-analyst/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/donnkoe/roblox-place-analyst/actions/workflows/test.yml) [![MIT](https://img.shields.io/badge/license-MIT-158677)](LICENSE) [![Install via Skills CLI](https://img.shields.io/badge/install-skills_CLI-146c94)](#установка) [![Release downloads](https://img.shields.io/github/downloads/donnkoe/roblox-place-analyst/total)](https://github.com/donnkoe/roblox-place-analyst/releases)
 
-[Пример отчёта на английском](examples/island.md) · [English](README.md)
+**От ссылки на Roblox до первой проверки в Studio.** Сравни решения игроков, подбери модели и составь план собственного прототипа.
 
-![5 объектов, 2 уникальных ID ассетов, 1 скрипт](media/demo.gif)
+[Скачать интерактивный отчёт Hideout](https://github.com/donnkoe/roblox-place-analyst/releases/download/v0.6.0/Hideout.html) · [Установка](#установка) · [English](README.md)
 
-*Демо без сети · Сводка проверки учебного файла. Идентификаторы условные.* [island.rbxmx](examples/island.rbxmx)
+![Иллюстрация наблюдений в Hideout и идея теста](media/hideout.gif)
+
+**Найдёт ли игрок топливо без маркера?** В отчёте есть таймкоды обычного забега, сравнение трёх игр, три модели и план теста для двух игроков. GIF иллюстрирует наблюдения из предыдущего разбора. Интерфейс HTML на английском.
+
+## Галерея
+
+| Пример | Что проверить |
+|---|---|
+| [Hideout](examples/hideout-v03.ru.md) | Когда игрок видит вывеску |
+| [Четыре игры](examples/four-games.ru.md) | Какие решения определяют основной цикл |
+| [Beacon Run](examples/island.md) | Как прилив влияет на выбор маршрута |
+| [Проверка модели](media/demo.gif) | Какие ссылки на ассеты повторяются |
+
+## Интерактивный отчёт · v0.6
+
+Скачай HTML и открой в браузере с JavaScript. Интернет нужен для внешних ссылок и загрузки миниатюр Roblox. Печать включает все разделы. При перезагрузке отметки задач сбрасываются. Для сборки из корня репозитория понадобится Python 3.10+.
+
+```sh
+python roblox-place-analyst/scripts/report.py examples/hideout.json --cover media/pine-creek.png --out report.html
+```
+
+Для сравнения передай JSON в UTF-8 из `roblox.py --batch`. Для карточек добавь `--models models.json --previews` с результатом `roblox.py --models`. По одним метаданным нельзя восстановить решения игрока. [Добавь наблюдения и этапы своего прототипа](roblox-place-analyst/references/interactive.md), чтобы получить схему и задачи с критериями проверки.
+
+### Другие агенты
+
+В команде установки можно выбрать `-a codex`, `-a claude-code` или `-a cursor`. На Windows проверены пути установки Skills CLI и запуск скриптов Python. Диалоги с Claude Code и Cursor не проверялись. Доступ к браузеру и Studio зависит от среды.
 
 > «У меня маленький остров. Нравится Natural Disaster Survival. Что проверить до покупки моделей?»
 >

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: https://*.rbxcdn.com">
+<title>Place report</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:0 5vw 60px;max-width:1280px;background:#f3f6f5;color:#142637;font:16px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
+header,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;padding:18px 0;font-weight:750}
+button,select,input{font:inherit;color:inherit;max-width:100%;accent-color:#006d65}
+button,select,input[type=search]{border:1px solid #bbcacc;background:white;padding:9px 14px;border-radius:8px;cursor:pointer;min-height:44px}
+button:hover,a:hover{color:#006d65;background:#def6ec}a{color:#00655c;text-underline-offset:3px}
+:focus-visible{outline:3px solid #e47617;outline-offset:3px}
+aside{background:#10263b;color:white;padding:clamp(22px,4vw,54px);border-radius:18px;background-size:cover;background-position:center}
+h1,h2,h3,p{margin:0 0 12px}h1{font-size:clamp(42px,6vw,78px);letter-spacing:-.05em;line-height:1.04;max-width:68%}
+aside p{max-width:47%;color:#e2eef7;margin:0}aside b{display:block;color:#89eed8;margin-bottom:16px}
+h2{font-size:clamp(24px,3vw,34px);line-height:1.2;letter-spacing:-.035em;margin-top:24px}
+nav{border-bottom:1px solid #bdcdcf;padding:12px 0;gap:5px}
+nav button{background:transparent;border:0;font-weight:650}
+nav [aria-pressed=true]{background:#10263b;color:white}
+[hidden]{display:none!important}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:16px;margin-top:18px}
+article,label.task{background:white;border:1px solid #d5dfdf;border-radius:12px;padding:20px;display:block}
+small,.sub{color:#4d6270}strong{color:#06685c}
+.event{display:grid;grid-template-columns:minmax(104px,16%) 1fr;gap:14px;padding:18px 0;border-bottom:1px solid #cbd8d9}
+.event a{font:700 16px/1.6 monospace}.event p{margin:0}
+.flow{border-left:3px solid #008574;padding-left:22px;margin:20px 0}
+.flow article+article:before{content:'↓';display:block;color:#00756a;font-size:24px}
+.flow article{border:none;border-radius:0;padding:12px 20px}
+label.task{margin:10px 0;cursor:pointer}label.task input{width:20px;height:20px;vertical-align:middle;margin:0 10px 0 0}
+label.task:has(:checked){background:#def6ec}.task p{margin:6px 0 0 30px}
+img{width:100%;height:160px;object-fit:contain;background:#eef3f6;border-radius:8px}
+progress{accent-color:#00756a;width:100%}footer{margin-top:32px;color:#4d6270}
+@media(max-width:680px){aside{background-position:66% center;box-shadow:inset 0 0 0 600px #091b3177}aside p,h1{max-width:100%}nav button{padding:8px}header{font-size:14px}.event{grid-template-columns:1fr;gap:4px}}
+@media print{body{padding:0}nav,button,select,input[type=search]{display:none!important}section[hidden]{display:block!important}aside,aside p,aside b{background:none!important;color:black}article,.task,.event{break-inside:avoid}}
+</style>
+<header>Roblox Place Analyst<button onclick="print()">Print / PDF</button></header>
+<aside><b></b><h1></h1><p></p></aside>
+<nav aria-label="Report sections"></nav><main></main><footer></footer>
+<script>
+'use strict'
+const data=/*DATA*/, $=s=>document.querySelector(s)
+function add(parent,tag,text,cls){
+ const node=document.createElement(tag)
+ node.textContent=text??''
+ if(cls)node.className=cls
+ parent.append(node)
+ return node
+}
+function link(p,label,url){
+ try{
+  const u=new URL(url)
+  if(u.protocol==='https:'&&!u.username&&!u.password){
+   const a=add(p,'a',label)
+   a.href=u.href
+   a.rel='noopener noreferrer'
+   a.target='_blank'
+   return
+  }
+ }catch{}
+ add(p,'span',label)
+}
+document.title=$('h1').textContent=data.title||data.games[0].name
+$('aside b').textContent=data.kicker||'Research notes'
+$('aside p').textContent=data.subtitle||''
+if(data.cover)$('aside').style.backgroundImage='linear-gradient(90deg,#091b31 0%,#091b31cc 35%,#091b3110),url('+data.cover+')'
+const pages=[]
+function page(name,title,note){
+ const b=add($('nav'),'button',name),s=add($('main'),'section')
+ add(s,'h2',title)
+ if(note)add(s,'p',note,'sub')
+ pages.push([b,s])
+ b.onclick=()=>pages.forEach(([tab,panel])=>{
+  tab.setAttribute('aria-pressed',String(tab===b))
+  panel.hidden=tab!==b
+ })
+ return s
+}
+if(data.events.length){
+ const p=page('Evidence',data.question||'What happened?',data.scope)
+ for(const e of data.events){
+  const row=add(p,'div','','event')
+  link(row,e.time||'Source',e.source)
+  const info=add(row,'div')
+  add(info,'strong',e.label||'Unknown')
+  add(info,'p',e.text)
+ }
+}
+const compare=page('Compare','Compare places','Select a place to focus on its evidence or show all side by side.')
+const select=add(compare,'select')
+select.setAttribute('aria-label','Place')
+add(select,'option','All places').value=''
+const grid=add(compare,'div','','grid')
+data.games.forEach((g,i)=>{
+ add(select,'option',g.name).value=String(i)
+ const c=add(grid,'article')
+ link(add(c,'h3'),g.name,g.source)
+ add(c,'p',[g.author,g.genre,g.players?'Capacity '+g.players:null,g.status].filter(Boolean).join(' · '),'sub')
+ if(g.issues)add(c,'p','Missing or partial data · '+g.issues)
+ add(c,'p',g.choice)
+ if(g.test){add(c,'strong','Prototype test');add(c,'p',g.test)}
+})
+select.onchange=()=>Array.from(grid.children).forEach((el,i)=>el.hidden=select.value!==''&&i!==Number(select.value))
+if(data.assets.length){
+ const p=page('Asset finder','Creator Store alternatives','Similar assets only. Check availability, scripts and dependencies in an isolated project. Loading images contacts Roblox.')
+ const bar=add(p,'div','','row'),q=add(bar,'input'),load=add(bar,'button','Load previews')
+ q.type='search';q.placeholder='Find a model or creator';q.setAttribute('aria-label',q.placeholder)
+ const count=add(bar,'span');count.setAttribute('aria-live','polite')
+ const cards=add(p,'div','','grid')
+ for(const a of data.assets){
+  const c=add(cards,'article')
+  const pic=add(c,'img')
+  pic.hidden=true;pic.alt=a.name||a.id
+  pic.onerror=()=>{pic.hidden=true;add(c,'small','Preview unavailable. Open the Store link.')}
+  if(/^https:\/\/[a-z0-9.-]+\.rbxcdn\.com\//i.test(a.preview))pic.dataset.src=a.preview
+  link(add(c,'h3'),a.name||a.id,'https://create.roblox.com/store/asset/'+a.id)
+  add(c,'p',(a.creator||'Unknown creator')+' · '+(a.price||'Check price'))
+  add(c,'p',a.fit)
+  add(c,'small','#'+a.id+' · '+(a.hasScripts===false?'No scripts reported':a.hasScripts===true?'Scripts reported':'Script status unknown'))
+ }
+ load.onclick=()=>{
+  for(const pic of cards.querySelectorAll('img[data-src]')){pic.hidden=false;pic.src=pic.dataset.src}
+  load.hidden=true
+ }
+ if(!cards.querySelector('img[data-src]'))load.hidden=true
+ q.oninput=()=>{
+  let n=0
+  for(const c of cards.children){c.hidden=!c.textContent.toLowerCase().includes(q.value.trim().toLowerCase());if(!c.hidden)n++}
+  count.textContent=n+' of '+cards.children.length
+ }
+ q.oninput()
+}
+if(data.steps.length){
+ const arch=page('Architecture',data.prototype||'System design','Proposed implementation for an original prototype. Each transition runs on the server.')
+ const flow=add(arch,'div','','flow')
+ const plan=page('Roadmap','First playtest','Mark a task complete when its test passes. Progress lasts until you reload.')
+ const progress=add(plan,'progress');progress.max=data.steps.length;progress.setAttribute('aria-label','Completed tasks')
+ const status=add(plan,'p');status.setAttribute('aria-live','polite')
+ const update=()=>{progress.value=plan.querySelectorAll('input:checked').length;status.textContent=progress.value+' / '+progress.max+' complete'}
+ data.steps.forEach((s,i)=>{
+  const box=add(flow,'article')
+  add(box,'h3',(i+1)+' · '+s.state)
+  for(const [k,v] of [['Player',s.action],['Server',s.server],['Client',s.ui]]){
+   const row=add(box,'div');add(row,'strong',k+' → ');add(row,'span',v)
+  }
+  const task=add(plan,'label','','task'),check=add(task,'input')
+  check.type='checkbox';check.onchange=update
+  add(task,'b',s.task||s.state);add(task,'p',s.test)
+ })
+ update()
+ if(data.later)add(plan,'p','Later · '+data.later)
+}
+pages[0][0].click()
+$('footer').textContent=data.footer||'Roblox Place Analyst · Independent research'
+</script></html>

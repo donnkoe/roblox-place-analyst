@@ -1,0 +1,137 @@
+{
+  "title": "Hideout",
+  "kicker": "Field study   /   Pine Creek",
+  "subtitle": "How does an empty fuel tank tell players where to go? Follow the clues from arrival to refuelling, then design a two-room rescue game.",
+  "question": "What points the player toward fuel?",
+  "scope": "WatchMeWin · Selected moments from a standard run, reviewed 18 Dec 2026. Gaps between clips are unverified. Endless mode is outside this review.",
+  "events": [
+    {
+      "time": "00:41.508",
+      "label": "Observed",
+      "text": "The fuel indicator reads 3%. A red LOW label appears while the number stays the same.",
+      "source": "https://www.youtube.com/watch?v=toWBQ4GZWg4&t=41s"
+    },
+    {
+      "time": "00:46.308",
+      "label": "Observed",
+      "text": "A fuel sign is already visible through the window while the door shows a lock prompt.",
+      "source": "https://www.youtube.com/watch?v=toWBQ4GZWg4&t=46s"
+    },
+    {
+      "time": "00:49.963",
+      "label": "Observed",
+      "text": "The new task panel shows a can marker with a distance. Refuelling appears before the other objectives.",
+      "source": "https://www.youtube.com/watch?v=toWBQ4GZWg4&t=49s"
+    },
+    {
+      "time": "00:51.308",
+      "label": "Observed",
+      "text": "Fuel 0/1, beds 0/1 and food 0/3 are separate from the decoration bonus in this run.",
+      "source": "https://www.youtube.com/watch?v=toWBQ4GZWg4&t=51s"
+    },
+    {
+      "time": "15:49",
+      "label": "Observed",
+      "text": "An outline and arrow highlight the receiving point.",
+      "source": "https://www.youtube.com/watch?v=toWBQ4GZWg4&t=949s"
+    },
+    {
+      "time": "Test idea",
+      "label": "Inferred",
+      "text": "Seeing a destination before the door opens may help orientation. Compare two runs with and without the window.",
+      "source": "https://www.youtube.com/watch?v=toWBQ4GZWg4&t=46s"
+    },
+    {
+      "time": "Open question",
+      "label": "Unknown",
+      "text": "The warning threshold and exact server timing cannot be recovered from these frames.",
+      "source": "https://www.youtube.com/watch?v=toWBQ4GZWg4&t=41s"
+    }
+  ],
+  "games": [
+    {
+      "name": "Hideout",
+      "source": "https://www.roblox.com/games/126585979330205",
+      "choice": "Find supplies before departure. The fuel warning and sign compete for attention.",
+      "test": "Hide the marker. Can a new player find the fuel sign?"
+    },
+    {
+      "name": "Potato Empire",
+      "source": "https://www.roblox.com/games/72297563441708",
+      "choice": "Plant, water, harvest and sell. Choose between more land and better tools.",
+      "test": "Offer one upgrade after the first harvest. Track the next purchase."
+    },
+    {
+      "name": "Dueling Grounds",
+      "source": "https://www.roblox.com/games/94217045453265",
+      "choice": "One defensive key distinguishes tapping to parry from holding to block.",
+      "test": "Use a practice target. Can players predict the result of holding the key?"
+    }
+  ],
+  "assets": [
+    {
+      "id": "131441391516008",
+      "name": "Fuel can",
+      "creator": "bigkye",
+      "fit": "Use as a carryable silhouette. Replace with a block battery for the first test.",
+      "price": "0 USD",
+      "hasScripts": false,
+      "preview": "https://tr.rbxcdn.com/180DAY-5b0a97be93e903b86db9cd33226e7b13/420/420/Model/Png/noFilter"
+    },
+    {
+      "id": "1157736012",
+      "name": "Snow Pine Tree(Winter)",
+      "creator": "TrammedUp",
+      "fit": "Frame the exit without hiding the destination. Start with a cone.",
+      "price": "0 USD",
+      "hasScripts": false,
+      "preview": "https://tr.rbxcdn.com/180DAY-05fb7fc9bc19cfc502076065b3a368e6/420/420/Model/Png/noFilter"
+    },
+    {
+      "id": "66229919",
+      "name": "Wooden Crate / Box",
+      "creator": "DJKK",
+      "fit": "Mark the pickup area. Test sightlines with a plain Part first.",
+      "price": "0 USD",
+      "hasScripts": false,
+      "preview": "https://tr.rbxcdn.com/180DAY-e730143569a6e97d62c2995a400afef3/420/420/Model/Png/noFilter"
+    }
+  ],
+  "prototype": "Storm relay · One battery, two choices",
+  "steps": [
+    {
+      "state": "Warning",
+      "action": "Spot the storm from the hut.",
+      "server": "Start the round and replicate a deadline.",
+      "ui": "Show the warning beside the window.",
+      "task": "Block out a hut and a winch platform",
+      "test": "A new player sees the beacon before leaving the hut."
+    },
+    {
+      "state": "Pickup",
+      "action": "Collect the shared battery.",
+      "server": "Validate distance and assign one holder atomically.",
+      "ui": "Display the holder on both screens.",
+      "task": "Implement one shared battery",
+      "test": "Two simultaneous pickups produce exactly one owner."
+    },
+    {
+      "state": "Routing",
+      "action": "Power the heater or the winch.",
+      "server": "Check ownership, range and charge. Consume once.",
+      "ui": "Light the selected destination.",
+      "task": "Connect two receivers",
+      "test": "A duplicate request never powers the second device."
+    },
+    {
+      "state": "Recovery",
+      "action": "Try another route next round.",
+      "server": "Reset ownership on exit and restore charge on restart.",
+      "ui": "Clear stale markers and display the result.",
+      "task": "Test restarts with two clients",
+      "test": "Disconnect the carrier. The next round starts with one available battery."
+    }
+  ],
+  "later": "Art passes, shops and persistence can wait until players change routes in response to the warning.",
+  "footer": "Roblox Place Analyst · Field notes from 18 Dec 2026 · Store metadata checked 19 Dec 2026. Candidate models are not confirmed originals."
+}

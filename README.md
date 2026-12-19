@@ -1,12 +1,37 @@
 ![Roblox Place Analyst](media/banner.png)
 
-**Turn one Roblox link into a first playtest.** An open-source AI agent skill for Roblox game analysis and development. Analyze gameplay mechanics, map layouts, visual assets, UI, economy, and progression. Discover Creator Store assets, inspect project files, analyze video frames, and generate actionable development blueprints for Roblox Studio.
+[![Stars](https://img.shields.io/github/stars/donnkoe/roblox-place-analyst?style=flat)](https://github.com/donnkoe/roblox-place-analyst/stargazers) [![Release](https://img.shields.io/github/v/release/donnkoe/roblox-place-analyst)](https://github.com/donnkoe/roblox-place-analyst/releases/latest) [![Tests](https://github.com/donnkoe/roblox-place-analyst/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/donnkoe/roblox-place-analyst/actions/workflows/test.yml) [![MIT](https://img.shields.io/badge/license-MIT-158677)](LICENSE) [![Install via Skills CLI](https://img.shields.io/badge/install-skills_CLI-146c94)](#install) [![Release downloads](https://img.shields.io/github/downloads/donnkoe/roblox-place-analyst/total)](https://github.com/donnkoe/roblox-place-analyst/releases)
 
-[Read the sample report](examples/island.md) · [Install](#install) · [Try it offline](#try-it-offline) · [Русский](README.ru.md)
+**Turn a public Roblox link into a first playtest.** Compare player choices, find Creator Store alternatives and plan an original prototype in Studio.
 
-![5 instances, 2 unique asset IDs, 1 script](media/demo.gif)
+[Download the interactive Hideout report](https://github.com/donnkoe/roblox-place-analyst/releases/download/v0.6.0/Hideout.html) · [Install](#install) · [Русский](README.ru.md)
 
-*Offline demo · A visual summary of the sample file inspection. The IDs are placeholders.* [island.rbxmx](examples/island.rbxmx)
+![Illustrated Hideout observations and a playtest question](media/hideout.gif)
+
+**Can players find fuel before the marker appears?** Follow the timestamps from a standard Hideout run. Compare three games, load three Store previews and test a different rescue mechanic with two players. The illustration summarizes earlier observations. It is not game footage.
+
+## Showcase
+
+| Study | What to look for |
+|---|---|
+| [Hideout field notes](examples/hideout-v03.ru.md) | The sign is visible before the door opens. |
+| [Four games](examples/four-games.ru.md) | Compare a resource decision, card placement, defense and farming. |
+| [Beacon Run](examples/island.md) | Design a route choice around a changing tide. |
+| [Offline inspection](media/demo.gif) | Count model references in a synthetic file. |
+
+## Interactive reports · v0.6
+
+Open the downloaded HTML in a browser with JavaScript enabled. The report works offline except for external links and optional Roblox thumbnails. Use Print / PDF for all sections. Checkboxes reset on reload. From the repository root with Python 3.10+ run
+
+```sh
+python roblox-place-analyst/scripts/report.py examples/hideout.json --cover media/pine-creek.png --out report.html
+```
+
+For live comparisons pass UTF-8 JSON from `roblox.py --batch` as input. For model cards append `--models models.json --previews` using output from `roblox.py --models`. Raw metadata alone cannot identify decisions. [Add sourced events and original design steps](roblox-place-analyst/references/interactive.md) to generate the system diagram and playtest roadmap.
+
+### Agent setup
+
+Use the install command below with `-a codex`, `-a claude-code` or `-a cursor`. The Skills CLI installation paths and Python helpers were tested on Windows. Full conversations in Claude Code and Cursor remain untested. Browser and Studio access depend on the host.
 
 > **You** · “I like Natural Disaster Survival. I have a small island and no art budget. What should I build first?”
 >

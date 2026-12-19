@@ -1,13 +1,13 @@
 ---
 name: roblox-place-analyst
-description: "Analyze a Roblox game by title, public Roblox share link, place URL or ID, find Creator Store alternatives, inspect user-supplied .rbxlx or .rbxmx files, and plan an original Roblox Studio prototype. Compare multiple games, review footage frame by frame, match visual asset candidates and analyze a selected Studio project. Разбор коротких ссылок Roblox, покадровый анализ видео, подбор паков и адаптация механик под свою карту. Use for reference analysis and project planning, not general Luau debugging."
+description: "Analyze a Roblox game by title, public Roblox share link, place URL or ID, find Creator Store alternatives, inspect user-supplied .rbxlx or .rbxmx files, and plan an original Roblox Studio prototype. Build interactive HTML reports with comparisons, system diagrams and playtest roadmaps. Compare multiple games, review footage frame by frame, match visual asset candidates and analyze a selected Studio project. Разбор коротких ссылок Roblox, покадровый анализ видео, подбор паков и адаптация механик под свою карту. Use for reference analysis and project planning, not general Luau debugging."
 metadata:
-  version: "0.5.0"
+  version: "0.6.0"
 ---
 
 # Roblox Place Analyst
 
-Answer in the user's language. One title, a public URL or a place ID is enough. Deliver one Markdown report. Focus on the requested question when narrow. A screenshot, project export, budget and team size are optional. Analysis alone never requires a purchase, an import, editing Studio or publishing anything.
+Answer in the user's language. One title, a public URL or a place ID is enough. Deliver one report. For detailed analyses, multiple games, asset galleries, architecture or roadmaps, use [interactive reports](references/interactive.md) to create one portable HTML file unless the user prefers another format. Use Markdown for short answers. Focus on the requested question when narrow. A screenshot, project export, budget and team size are optional. Analysis alone never requires a purchase, an import, editing Studio or publishing anything.
 
 ## Pick the shortest useful path
 
